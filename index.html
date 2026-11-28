@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doutor Fogão | Manutenção Especializada a Domicílio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header class="hero-wrapper p-2 p-md-3">
+        <div class="hero-container position-relative overflow-hidden">
+            
+            <!-- Navbar Flutuante Branca (Pílula) -->
+            <nav class="navbar navbar-expand-lg floating-navbar mx-auto mt-3 px-3 px-lg-4">
+                <div class="container-fluid">
+                   
+                    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                        <div class="brand-badge">
+                            <i class="bi bi-wrench-adjustable-circle-fill"></i>
+                        </div>
+                        <div class="brand-text">
+                            <span class="d-block lh-1 text-navy fw-black">DOUTOR</span>
+                            <span class="d-block lh-1 text-red fw-black">FOGÃO</span>
+                        </div>
+                    </a>
+
+                    <!-- Botão Mobile -->
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                  
+                    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                        <ul class="navbar-nav gap-lg-3 my-3 my-lg-0">
+                            <li class="nav-item"><a class="nav-link active-pill" href="#inicio">Início</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre Nós</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#servicos">O que Consertamos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#como-funciona">Como Funciona</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="d-none d-lg-flex align-items-center gap-3">
+                        <div class="d-flex align-items-center gap-2">
+                            <div class="phone-icon-circle">
+                                <i class="bi bi-whatsapp"></i>
+                            </div>
+                            <div class="lh-sm">
+                                <small class="text-muted d-block" style="font-size: 0.7rem;">Atendimento Rápido</small>
+                                <a href="https://wa.me/555491920998" target="_blank" class="text-navy fw-bold text-decoration-none small">+55 54 9192-0998</a>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/555491920998?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20a%20domicílio." target="_blank" class="btn btn-red-pill">
+                            Pedir Orçamento <span class="arrow-circle"><i class="bi bi-arrow-up-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container hero-content py-5 mt-lg-4">
+                <div class="row align-items-end g-4">
+                    <div class="col-lg-7 text-white">
+                        <!-- Badge de Avaliação -->
+                        <div class="rating-pill d-inline-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-red rounded-pill"><i class="bi bi-house-check-fill me-1"></i> A Domicílio</span>
+                            <span class="text-warning small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </span>
+                            <span class="small fw-semibold">Atendimento na sua casa</span>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="glass-tag">Fogões Nacionais</span>
+                            <span class="glass-tag">Geladeiras</span>
+                            <span class="glass-tag">Máquinas de Lavar</span>
+                        </div>
+
+                        <h1 class="display-4 fw-black mb-3 text-uppercase">
+                            Seu eletrodoméstico <span class="text-red-highlight">sempre em boas mãos!</span>
+                        </h1>
+
+                        <p class="lead text-light opacity-75 mb-4">
+                            Assistência técnica especializada diretamente no conforto da sua residência. Diagnóstico preciso, peças de qualidade e garantia no serviço.
+                        </p>
+
+                        <div class="d-flex flex-wrap align-items-center gap-3">
+                            <a href="#servicos" class="btn btn-red-pill btn-lg">
+                                Ver O Que Consertamos <span class="arrow-circle"><i class="bi bi-arrow-down-right"></i></span>
+                            </a>
+                            <a href="https://wa.me/555491920998" target="_blank" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold">
+                                <i class="bi bi-whatsapp me-2"></i>Chamar Técnico Agora
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 d-flex justify-content-lg-end">
+                        <div class="hero-floating-card p-3 p-md-4">
+                            <div class="d-flex align-items-center justify-content-between mb-2">
+                                <div>
+                                    <h3 class="fw-black text-navy mb-0">100%</h3>
+                                    <small class="text-muted fw-semibold">Atendimento Residencial</small>
+                                </div>
+                                <div class="icon-box-red">
+                                    <i class="bi bi-tools fs-4"></i>
+                                </div>
+                            </div>
+                            <p class="small text-secondary mb-3">
+                                Não precisa transportar seu aparelho! Vamos até a sua casa com ferramentas completas para resolver o problema.
+                            </p>
+                            <div class="d-flex align-items-center gap-2 pt-2 border-top">
+                                <i class="bi bi-shield-check text-red fs-5"></i>
+                                <span class="small fw-bold text-navy">Todas as marcas nacionais</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+   
+    <section class="brands-strip py-4 border-bottom bg-white">
+        <div class="container">
+            <p class="text-center text-muted small text-uppercase fw-bold tracking-wider mb-3">
+                Atendemos todas as principais marcas nacionais
+            </p>
+            <div class="row row-cols-2 row-cols-md-5 g-3 text-center align-items-center opacity-75">
+                <div class="col"><span class="brand-logo-text">BRASTEMP</span></div>
+                <div class="col"><span class="brand-logo-text">CONSUL</span></div>
+                <div class="col"><span class="brand-logo-text">ELECTROLUX</span></div>
+                <div class="col"><span class="brand-logo-text">DAKO / ATLAS</span></div>
+                <div class="col col-12"><span class="brand-logo-text">ITATIAIA & OUTRAS</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-5 my-lg-4">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <!-- Coluna Esquerda: Miniatura + Redes -->
+                <div class="col-lg-4">
+                    <div class="section-dot-label mb-2">
+                        <span class="dot"></span> SOBRE O DOUTOR FOGÃO
+                    </div>
+                    <div class="about-thumb-card position-relative mb-3">
+                        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=600&q=80" alt="Técnico realizando manutenção" class="img-fluid rounded-4 shadow-sm">
+                        <div class="thumb-badge bg-navy text-white px-3 py-2 rounded-3">
+                            <i class="bi bi-house-door-fill text-red me-1"></i> Vou até você!
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <a href="mailto:drfogaobg@gmail.com" class="social-mini-btn" title="E-mail"><i class="bi bi-envelope-fill"></i></a>
+                        <a href="https://wa.me/555491920998" target="_blank" class="social-mini-btn" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        <span class="small text-muted fw-medium">drfogaobg@gmail.com</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <h2 class="about-statement fw-bold text-navy mb-4">
+                        O Doutor Fogão nasceu com um objetivo simples: oferecer manutenção técnica de confiança, rápida e transparente <span class="text-red">diretamente na casa do cliente</span> — sem dor de cabeça para transportar eletrodomésticos pesados.
+                    </h2>
+                    <div class="d-flex flex-wrap align-items-center gap-3">
+                        <a href="https://wa.me/555491920998?text=Olá%20Doutor%20Fogão!%20Preciso%20agendar%20uma%20visita." target="_blank" class="btn btn-red-pill">
+                            Agendar Visita Técnica <span class="arrow-circle"><i class="bi bi-arrow-up-right"></i></span>
+                        </a>
+                        <a href="tel:+555491920998" class="btn btn-link text-navy fw-bold text-decoration-underline">
+                            Ligar: +55 54 9192-0998
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="servicos" class="py-5 bg-light-gray">
+        <div class="container">
+            <!-- Cabeçalho da Seção -->
+            <div class="row align-items-end mb-5">
+                <div class="col-lg-6">
+                    <div class="section-dot-label mb-2">
+                        <span class="dot"></span> NOSSOS SERVIÇOS
+                    </div>
+                    <h2 class="display-5 fw-black text-navy mb-0">
+                        Tudo o que sua cozinha e lavanderia precisam
+                    </h2>
+                </div>
+                <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+                    <p class="text-muted mb-0">
+                        Selecione um aparelho abaixo para visualizar todos os <strong>tipos de conserto e manutenção</strong> realizados em domicílio.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Cards dos 3 Eletrodomésticos -->
+            <div class="row g-4">
+                
+                <!-- CARD 1: FOGÃO -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-card-overlay"></div>
+                        <div class="service-card-top">
+                            <span class="badge bg-red rounded-pill px-3 py-2">Todas as Marcas Nacionais</span>
+                            <div class="service-icon-badge">
+                                <i class="bi bi-fire"></i>
+                            </div>
+                        </div>
+                        <div class="service-card-bottom">
+                            <h3 class="fw-black text-white mb-2">Fogão</h3>
+                            <p class="text-light small opacity-90 mb-3">
+                                Reparo completo, desobstrução de queimadores, limpeza de forno, regulagem, instalação e troca de tubulação e mangueiras.
+                            </p>
+                            <!-- Botão que abre as opções detalhadas -->
+                            <button type="button" class="btn btn-service-action w-100" data-appliance="fogao">
+                                <span>Ver tipos de conserto</span>
+                                <span class="arrow-circle-dark"><i class="bi bi-plus-lg"></i></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: GELADEIRA -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-card-overlay"></div>
+                        <div class="service-card-top">
+                            <span class="badge bg-navy rounded-pill px-3 py-2">Refrigeração</span>
+                            <div class="service-icon-badge">
+                                <i class="bi bi-snow2"></i>
+                            </div>
+                        </div>
+                        <div class="service-card-bottom">
+                            <h3 class="fw-black text-white mb-2">Geladeira</h3>
+                            <p class="text-light small opacity-90 mb-3">
+                                Troca de compressor, avaliação completa de rede sensora, troca de placa, moto ventilador e resistência.
+                            </p>
+                            <!-- Botão que abre as opções detalhadas -->
+                            <button type="button" class="btn btn-service-action w-100" data-appliance="geladeira">
+                                <span>Ver tipos de conserto</span>
+                                <span class="arrow-circle-dark"><i class="bi bi-plus-lg"></i></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: MÁQUINA DE LAVAR -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-card-overlay"></div>
+                        <div class="service-card-top">
+                            <span class="badge bg-red rounded-pill px-3 py-2">Lavanderia</span>
+                            <div class="service-icon-badge">
+                                <i class="bi bi-droplet-half"></i>
+                            </div>
+                        </div>
+                        <div class="service-card-bottom">
+                            <h3 class="fw-black text-white mb-2">Máquina de Lavar</h3>
+                            <p class="text-light small opacity-90 mb-3">
+                                Limpeza periódica higienizante, troca de mecanismo, placa de potência, válvula de entrada de água e eletrobomba.
+                            </p>
+                            <!-- Botão que abre as opções detalhadas -->
+                            <button type="button" class="btn btn-service-action w-100" data-appliance="maquina">
+                                <span>Ver tipos de conserto</span>
+                                <span class="arrow-circle-dark"><i class="bi bi-plus-lg"></i></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+ 
+    <section id="como-funciona" class="py-5 my-lg-4">
+        <div class="container">
+            <div class="row align-items-end mb-5">
+                <div class="col-lg-6">
+                    <div class="section-dot-label mb-2">
+                        <span class="dot"></span> NOSSO PROCESSO
+                    </div>
+                    <h2 class="display-5 fw-black text-navy mb-0">
+                        Como trabalhamos, do início ao fim
+                    </h2>
+                </div>
+                <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+                    <p class="text-muted mb-0">Atendimento prático, limpo e organizado dentro da sua residência.</p>
+                </div>
+            </div>
+
+            <!-- Grid Bento (4 Passos) -->
+            <div class="row g-4">
+                <!-- Passo 01 (Vertical Esquerda) -->
+                <div class="col-lg-4">
+                    <div class="bento-card bento-tall h-100 d-flex flex-column justify-content-between">
+                        <div class="p-4">
+                            <span class="step-tag">Passo 01</span>
+                            <h4 class="fw-bold text-navy mt-2">Contato e Agendamento</h4>
+                            <p class="text-muted small">
+                                Você chama no WhatsApp ou e-mail, informa o modelo do aparelho e o defeito apresentado. Combinamos o melhor horário.
+                            </p>
+                        </div>
+                        <div class="bento-img-bottom">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="Agendamento" class="img-fluid w-100">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita com Passos 02, 03 e 04 -->
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <!-- Passo 02 -->
+                        <div class="col-md-6">
+                            <div class="bento-card p-4 h-100">
+                                <span class="step-tag">Passo 02</span>
+                                <h4 class="fw-bold text-navy mt-2">Visita Técnica a Domicílio</h4>
+                                <p class="text-muted small mb-4">
+                                    O técnico vai até a sua casa pontualmente equipado para avaliar o fogão, geladeira ou máquina de lavar no local.
+                                </p>
+                                <div class="d-flex gap-2">
+                                    <span class="bento-pill-icon"><i class="bi bi-house-check"></i></span>
+                                    <span class="bento-pill-icon"><i class="bi bi-geo-alt"></i></span>
+                                    <span class="bento-pill-icon"><i class="bi bi-clock-history"></i></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Passo 03 -->
+                        <div class="col-md-6">
+                            <div class="bento-card p-4 h-100">
+                                <span class="step-tag">Passo 03</span>
+                                <h4 class="fw-bold text-navy mt-2">Orçamento Transparente</h4>
+                                <p class="text-muted small mb-3">
+                                    Explicamos exatamente qual peça precisa ser trocada ou reparada antes de iniciar qualquer serviço.
+                                </p>
+                                <div class="p-3 bg-light rounded-3 border-start border-4 border-danger">
+                                    <small class="fw-bold text-navy d-block">Sem surpresas na hora de pagar</small>
+                                    <small class="text-muted">Você aprova o serviço com total clareza.</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Passo 04 (Card Largo Azul Marinho/Vermelho) -->
+                        <div class="col-12">
+                            <div class="bento-card bento-highlight p-4 p-md-5 text-white">
+                                <div class="row align-items-center g-4">
+                                    <div class="col-md-7">
+                                        <span class="badge bg-red mb-2">Passo 04 • Garantia Total</span>
+                                        <h3 class="fw-black mb-2">Não saímos até ficar perfeito</h3>
+                                        <p class="text-light opacity-75 small mb-3">
+                                            Realizamos todos os testes de segurança (especialmente vazamento de gás, vedação e ciclos) na sua frente.
+                                        </p>
+                                        <a href="https://wa.me/555491920998" target="_blank" class="btn btn-light text-navy fw-bold rounded-pill px-4">
+                                            Solicitar Atendimento Agora
+                                        </a>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <div class="checklist-box bg-white text-navy p-3 rounded-4 shadow">
+                                            <div class="fw-bold small border-bottom pb-2 mb-2 text-red">
+                                                <i class="bi bi-clipboard2-check-fill me-1"></i> Checklist Doutor Fogão
+                                            </div>
+                                            <ul class="list-unstyled small mb-0 d-grid gap-2">
+                                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Teste de segurança e vedação</li>
+                                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Peças testadas no local</li>
+                                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Limpeza e organização</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="contato" class="bg-navy text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+                <div class="col-lg-5">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div class="brand-badge bg-red text-white">
+                            <i class="bi bi-wrench-adjustable-circle-fill"></i>
+                        </div>
+                        <span class="fs-4 fw-black">DOUTOR <span class="text-red">FOGÃO</span></span>
+                    </div>
+                    <p class="text-light opacity-75 small">
+                        Manutenção especializada a domicílio em fogões de todas as marcas nacionais, geladeiras e máquinas de lavar. Seu eletrodoméstico sempre em boas mãos!
+                    </p>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-uppercase mb-3">Serviços</h6>
+                    <ul class="list-unstyled small d-grid gap-2 text-light opacity-75">
+                        <li><a href="#servicos" class="text-reset text-decoration-none">Conserto de Fogão</a></li>
+                        <li><a href="#servicos" class="text-reset text-decoration-none">Conserto de Geladeira</a></li>
+                        <li><a href="#servicos" class="text-reset text-decoration-none">Máquina de Lavar</a></li>
+                        <li><a href="#como-funciona" class="text-reset text-decoration-none">Atendimento a Domicílio</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="fw-bold text-uppercase mb-3">Fale Conosco</h6>
+                    <ul class="list-unstyled small d-grid gap-3">
+                        <li class="d-flex align-items-center gap-2">
+                            <i class="bi bi-whatsapp text-red fs-5"></i>
+                            <a href="https://wa.me/555491920998" target="_blank" class="text-white text-decoration-none fw-semibold">+55 54 9192-0998</a>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <i class="bi bi-envelope-fill text-red fs-5"></i>
+                            <a href="mailto:drfogaobg@gmail.com" class="text-white text-decoration-none">drfogaobg@gmail.com</a>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <i class="bi bi-house-heart-fill text-red fs-5"></i>
+                            <span class="text-light opacity-75">Atendimento diretamente na sua residência</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-4 small text-light opacity-50">
+                <p class="mb-2 mb-md-0">&copy; 2026 Doutor Fogão. Todos os direitos reservados.</p>
+                <p class="mb-0">Seu eletrodoméstico sempre em boas mãos!</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="serviceDetailsModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-4 overflow-hidden shadow-lg">
+                <div class="modal-header bg-navy text-white border-0 p-4">
+                    <div>
+                        <span class="badge bg-red mb-1" id="modalBadge">Especialidade</span>
+                        <h4 class="modal-title fw-black" id="modalTitle">Tipos de Conserto</h4>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="text-muted small mb-3" id="modalSubtitle">Selecione o serviço que você precisa para solicitar orçamento direto no WhatsApp:</p>
+                    
+                    <!-- Lista dinâmica preenchida pelo JavaScript -->
+                    <div class="row g-2" id="modalServicesList"></div>
+                </div>
+                <div class="modal-footer bg-light border-0 p-3 d-flex justify-content-between">
+                    <span class="small text-muted"><i class="bi bi-house-check-fill text-red me-1"></i>Atendimento a domicílio</span>
+                    <a href="#" id="modalWhatsappBtn" target="_blank" class="btn btn-red-pill">
+                        Solicitar Orçamento no WhatsApp <span class="arrow-circle"><i class="bi bi-whatsapp"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botão Flutuante Fixo do WhatsApp -->
+    <a href="https://wa.me/555491920998?text=Olá%20Doutor%20Fogão!%20Gostaria%20de%20um%20atendimento%20a%20domicílio." target="_blank" class="whatsapp-float" title="Falar no WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript Personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>

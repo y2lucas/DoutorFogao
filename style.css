@@ -1,0 +1,386 @@
+/* =========================================================
+   VARIÁVEIS DE CORES E FONTES (Identidade Doutor Fogão)
+========================================================= */
+:root {
+    --navy: #051630;         /* Azul Marinho Profundo da Logo */
+    --navy-light: #0d274d;
+    --red: #E30613;          /* Vermelho Vibrante da Logo */
+    --red-hover: #b8040f;
+    --bg-gray: #F4F6F9;
+    --white: #FFFFFF;
+    --font-display: 'Archivo Black', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    color: #1e293b;
+    background-color: var(--white);
+    overflow-x: hidden;
+}
+
+
+.fw-black, h1, h2, .navbar-brand {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+}
+
+.text-navy { color: var(--navy) !important; }
+.text-red { color: var(--red) !important; }
+.bg-navy { background-color: var(--navy) !important; }
+.bg-red { background-color: var(--red) !important; }
+.bg-light-gray { background-color: var(--bg-gray); }
+
+
+.hero-container {
+    background: linear-gradient(105deg, rgba(5, 22, 48, 0.94) 0%, rgba(5, 22, 48, 0.78) 55%, rgba(227, 6, 19, 0.45) 100%),
+                url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    border-radius: 28px;
+    min-height: 620px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.floating-navbar {
+    background-color: var(--white);
+    border-radius: 50px;
+    width: 95%;
+    max-width: 1280px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+}
+
+.brand-badge {
+    width: 38px;
+    height: 38px;
+    background-color: var(--navy);
+    color: var(--white);
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 1.2rem;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: var(--navy);
+    font-size: 0.92rem;
+    padding: 0.45rem 1rem !important;
+    border-radius: 50px;
+    transition: all 0.25s ease;
+}
+
+.nav-link:hover, .nav-link.active-pill {
+    background-color: var(--navy);
+    color: var(--white) !important;
+}
+
+.phone-icon-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #fee2e2;
+    color: var(--red);
+    display: grid;
+    place-items: center;
+}
+
+.btn-red-pill {
+    background-color: var(--red);
+    color: var(--white);
+    border-radius: 50px;
+    padding: 0.55rem 0.65rem 0.55rem 1.3rem;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-red-pill:hover {
+    background-color: var(--red-hover);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.arrow-circle {
+    width: 28px;
+    height: 28px;
+    background-color: var(--navy);
+    color: var(--white);
+    border-radius: 50%;
+    display: inline-grid;
+    place-items: center;
+    font-size: 0.8rem;
+}
+
+/* Elementos do Hero */
+.rating-pill {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    padding: 6px 14px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.glass-tag {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+    color: var(--white);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 50px;
+}
+
+.text-red-highlight {
+    color: #ff4d58;
+}
+
+.hero-floating-card {
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(10px);
+    border-radius: 22px;
+    max-width: 340px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.icon-box-red {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background-color: #fee2e2;
+    color: var(--red);
+    display: grid;
+    place-items: center;
+}
+
+.brand-logo-text {
+    font-family: var(--font-display);
+    color: #64748b;
+    font-size: 1.05rem;
+    letter-spacing: 0.05em;
+}
+
+.section-dot-label {
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--navy);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.section-dot-label .dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--red);
+    border-radius: 50%;
+}
+
+.about-statement {
+    font-family: var(--font-body);
+    font-size: clamp(1.35rem, 2.5vw, 2rem);
+    line-height: 1.35;
+}
+
+.about-thumb-card .thumb-badge {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.social-mini-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: var(--navy);
+    color: var(--white);
+    display: grid;
+    place-items: center;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.social-mini-btn:hover {
+    background-color: var(--red);
+    color: var(--white);
+}
+
+
+.service-card {
+    position: relative;
+    height: 430px;
+    border-radius: 24px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.5rem;
+    box-shadow: 0 12px 28px rgba(5, 22, 48, 0.12);
+    transition: transform 0.35s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+}
+
+.service-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(5, 22, 48, 0.25) 0%, rgba(5, 22, 48, 0.85) 65%, rgba(5, 22, 48, 0.98) 100%);
+    z-index: 1;
+}
+
+.service-card-top, .service-card-bottom {
+    position: relative;
+    z-index: 2;
+}
+
+.service-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.service-icon-badge {
+    width: 42px;
+    height: 42px;
+    background-color: var(--white);
+    color: var(--navy);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-service-action {
+    background-color: var(--white);
+    color: var(--navy);
+    border-radius: 50px;
+    padding: 0.5rem 0.6rem 0.5rem 1.2rem;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: none;
+    transition: 0.25s;
+}
+
+.btn-service-action:hover {
+    background-color: var(--red);
+    color: var(--white);
+}
+
+.arrow-circle-dark {
+    width: 30px;
+    height: 30px;
+    background-color: var(--navy);
+    color: var(--white);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+
+.bento-card {
+    background-color: var(--bg-gray);
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(5, 22, 48, 0.06);
+}
+
+.bento-tall .bento-img-bottom img {
+    height: 240px;
+    object-fit: cover;
+}
+
+.step-tag {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--red);
+    text-transform: uppercase;
+}
+
+.bento-pill-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: var(--white);
+    color: var(--navy);
+    display: grid;
+    place-items: center;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.bento-highlight {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+}
+
+
+.repair-option-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    background-color: var(--white);
+}
+
+.repair-option-item:hover, .repair-option-item.selected {
+    border-color: var(--red);
+    background-color: #fff5f5;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 58px;
+    height: 58px;
+    background-color: #25d366;
+    color: var(--white);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 1.8rem;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+    z-index: 999;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    color: var(--white);
+}
+
+/* =========================================================
+   RESPONSIVIDADE MOBILE
+========================================================= */
+@media (max-width: 991px) {
+    .floating-navbar {
+        border-radius: 22px;
+        width: 94%;
+    }
+    .hero-container {
+        border-radius: 20px;
+        min-height: auto;
+    }
+    .service-card {
+        height: 380px;
+    }
+}
